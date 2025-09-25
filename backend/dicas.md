@@ -17,7 +17,7 @@ npm install jsonwebtoken
 criptografa senha
 npm install bcrypt
 
-"backend": "nodemon server.js" - no script do package.json
+"backend": "nodemon server.js" - no script do package.json (npm run backend)
 "main" muda para server.js - package.json
 
 no backend após git init
