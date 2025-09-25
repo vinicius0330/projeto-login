@@ -2,7 +2,7 @@ const express = require("express");
 const fs = require("fs"); // file system
 const path = require("path"); // caminho do arquivo do banco de dados
 const bcrypt = require("bcrypt"); 
-const jwt = require("jwt");
+const jwt = require("jsonwebtoken");
 const cors = require("cors");
 
 const app = express();
