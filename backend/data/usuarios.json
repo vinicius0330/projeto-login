@@ -1,1 +1,11 @@
-[]
+[
+  {
+    "email": "mariogames@email.com",
+    "senha": "$2b$10$KBxCjji6C21oL8wVat8Mhuk1MmK8vtl1Dfw2oFMtllpAZWTdEX.A6"
+  },
+  {
+    "id": 1758897316827,
+    "email": "sigma@email.com",
+    "senha": "$2b$10$3NrWmA0ydXijG8YOn2rH2OaKsKWrkubEO2wyMEK8WtQKO5vlJAKem"
+  }
+]
