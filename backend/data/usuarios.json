@@ -7,5 +7,20 @@
     "id": 1758897316827,
     "email": "sigma@email.com",
     "senha": "$2b$10$3NrWmA0ydXijG8YOn2rH2OaKsKWrkubEO2wyMEK8WtQKO5vlJAKem"
+  },
+  {
+    "id": 1759406184455,
+    "email": "zzz@gmail.com",
+    "senha": "$2b$10$L8eENfENs8/nGT5xhoU4LeB1OemNDA0sy6MfD/xNywtYo3Pj1nI86"
+  },
+  {
+    "id": 1759406389204,
+    "email": "zzzx@gmail.com",
+    "senha": "$2b$10$AwIBtmzm3R.V0FfKGnfLJucws9yXBlCCRfC7CYvBgWy7VcaBRHfKi"
+  },
+  {
+    "id": 1759406448781,
+    "email": "zzzxx@gmail.com",
+    "senha": "$2b$10$ToVhqIAZJoYzpM.rEveXtuTZvF1rMVe0P5GoVYZhcfiwHuc6oVgoe"
   }
 ]
