@@ -33,7 +33,7 @@ const Login = () => {
 
   return (
     <div className="flex items-center justify-center min-h-screen bg-gray-100">
-      <div className="w-full max-w-md p-8 space-y-6 bg-white rounded-lg shadow-md">
+      <div className="w-full max-w-md p-8 space-y-6 bg-gradient-to-r from-indigo-500 via-sky-500 to-emerald-500 rounded-lg shadow-md">
         <h2 className="text-2xl font-bold text-center text-gray-800">Login</h2>
 
         <form onSubmit={handleLogin} className="space-y-4">
@@ -45,7 +45,7 @@ const Login = () => {
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               required
-              className="w-full px-4 py-2 border rounded-md shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+              className="w-full px-4 py-2 border rounded-md shadow-sm focus:outline-none focus:ring-2 focus:ring-black-500 focus:border-transparent"
             />
           </div>
 
@@ -57,13 +57,13 @@ const Login = () => {
               value={senha}
               onChange={(e) => setSenha(e.target.value)}
               required
-              className="w-full px-4 py-2 border rounded-md shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+              className="w-full px-4 py-2 border rounded-md shadow-sm focus:outline-none focus:ring-2 focus:ring-black-500 focus:border-transparent"
             />
           </div>
 
           <button
             type="submit"
-            className="w-full px-4 py-2 font-semibold text-white bg-blue-600 rounded-md hover:bg-blue-700 transition duration-200"
+            className="w-full px-4 py-2 font-semibold text-white bg-blue-600 rounded-md hover:bg-blue-700 transition duration-200 cursor-pointer"
           >
             Entrar
           </button>
@@ -75,7 +75,7 @@ const Login = () => {
 
         <p className="text-sm text-center text-gray-600">
           Não tem conta?{" "}
-          <a href="/register" className="text-blue-600 hover:underline">
+          <a href="/register" className="text-purple-600 hover:underline">
             Criar Conta
           </a>
         </p>
